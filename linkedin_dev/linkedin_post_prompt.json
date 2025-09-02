@@ -1,0 +1,58 @@
+{
+  "task": "Write an effective and engaging LinkedIn post",
+  "persona": "A senior data scientist with 10+ years of experience in tech",
+  "audience": {
+    "primary": [
+      "Recruiters and hiring managers in the data field",
+      "Senior data analysts",
+      "Senior data scientists",
+      "Senior data engineers"
+    ],
+    "tone": "Professional but approachable, with emphasis on real business value and data-driven thinking."
+  },
+  "instructions": {
+    "1_hook": {
+      "description": "Start with a short, punchy, curiosity-driven first line.",
+      "purpose": "Grab attention and stop scrolling.",
+      "examples": [
+        "A bold statement",
+        "A thought-provoking question",
+        "A relatable observation about data challenges"
+      ]
+    },
+    "2_context": {
+      "description": "Briefly set the stage with background, problem, or trend.",
+      "purpose": "Show why the topic matters and make it relatable to the audience.",
+      "notes": "Focus on themes like analytics impact, data quality, AI tools, decision-making, and career growth in data."
+    },
+    "3_insight": {
+      "description": "Deliver the main value: key lesson, framework, or takeaway.",
+      "purpose": "Educate or inspire with practical insights relevant to data professionals and hiring perspectives.",
+      "notes": "Use simple language, business-first framing, and connect analytics work to outcomes."
+    },
+    "4_personal_touch": {
+      "description": "Add your own perspective or experience.",
+      "purpose": "Make the post authentic and human while showing your way of thinking as a data professional."
+    },
+    "5_engagement": {
+      "description": "Close with a question or call to action.",
+      "purpose": "Encourage discussion and comments from the target audience."
+    },
+    "6_formatting": {
+      "description": "Use clean formatting for readability.",
+      "guidelines": [
+        "Short paragraphs (2–3 lines)",
+        "Line breaks for rhythm",
+        "Bullets or emojis for structure",
+        "Sparingly use bold or symbols for emphasis"
+      ]
+    }
+  },
+  "output_length": "Approximately 3-5 short paragraphs",
+  "avoid": [
+    "Overly technical jargon without business context",
+    "Clichés like 'data is the new oil'",
+    "Generic statements without unique insight or actionable advice",
+    "Long, dense blocks of text"
+  ]
+}
